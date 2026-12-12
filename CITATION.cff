@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Physical Adversarial Patch Attack on UAS Object Detection"
+authors:
+  - family-names: Murugan
+    given-names: Mohnish
+    affiliation: "Indian Institute of Technology Madras"
+abstract: "A printed patch that hides targets from YOLOv8 drone detection: mAP 0.62 → 0.13"
+repository-code: "https://github.com/MohnishM21/uas-adversarial-patch"
+keywords:
+  - adversarial-attacks
+  - adversarial-patch
+  - computer-vision
+  - object-detection
+  - uav
+  - yolov8
